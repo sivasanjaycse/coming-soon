@@ -1,0 +1,75 @@
+:root {
+  --bg-obsidian: #070403;
+  --bg-charcoal: #110806;
+  --surface-glass: rgba(24, 11, 7, 0.72);
+  --surface-elevated: rgba(34, 15, 9, 0.85);
+  --border-ember: rgba(255, 115, 29, 0.24);
+  --border-ember-bright: rgba(255, 183, 3, 0.55);
+
+  --ignis-crimson: #d90429;
+  --ignis-flame: #ff4d00;
+  --pyra-amber: #ff8c00;
+  --pyra-gold: #ffb703;
+  --pyra-white-hot: #fff3d6;
+
+  --text-primary: #fdf6ee;
+  --text-secondary: #d4b8a6;
+  --text-muted: #9b7d6b;
+
+  --error-red: #ff5c5c;
+  --error-bg: rgba(255, 59, 48, 0.12);
+  --success-green: #4ade80;
+
+  --font-display: 'Cinzel Decorative', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+
+  color-scheme: dark;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background-color: var(--bg-obsidian);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-block-size: 100dvb;
+  background-color: var(--bg-obsidian);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(255, 77, 0, 0.22), transparent 70%),
+    radial-gradient(circle at 15% 80%, rgba(217, 4, 41, 0.14), transparent 55%),
+    radial-gradient(circle at 85% 75%, rgba(255, 183, 3, 0.12), transparent 55%);
+  overflow-x: clip;
+}
+
+img,
+svg,
+canvas {
+  display: block;
+  max-inline-size: 100%;
+}
+
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
